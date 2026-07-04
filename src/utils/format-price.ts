@@ -14,3 +14,7 @@ export function formatDiscounted(price: number): string {
   const discounted = applyDiscount(price);
   return `${formatPrice(discounted)} (${formatPrice(price)})`;
 }
+
+export function isFreeShipping(price: number): boolean {
+  return price >= 30000;
+}
